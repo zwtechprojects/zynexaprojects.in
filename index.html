@@ -27,8 +27,8 @@
     .top-bar {
       background: var(--dark);
       color: white;
-      padding: 0.5rem 0;
-      font-size: 0.9rem;
+      padding: 0.8rem 0;
+      font-size: 1rem;
     }
     
     .top-bar .container {
@@ -42,6 +42,7 @@
     .top-bar a {
       color: #FFEAA7;
       text-decoration: none;
+      font-weight: 500;
     }
     
     .top-bar a:hover { text-decoration: underline; }
@@ -214,6 +215,12 @@
       box-shadow: 0 5px 15px rgba(0,0,0,0.08);
     }
     
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    
     footer {
       background: var(--dark);
       color: white;
@@ -224,7 +231,7 @@
     @media (max-width: 768px) {
       .hero h1 { font-size: 2rem; }
       .nav-links { margin-top: 1rem; width: 100%; justify-content: center; }
-      .top-bar .container { justify-content: center; text-align: center; }
+      .top-bar .container { justify-content: center; text-align: center; font-size: 0.9rem; }
     }
   </style>
 </head>
@@ -372,12 +379,10 @@
         
         <div class="map">
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.789!2d80.25!3d13.05!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDAzJzAwLjAiTiA4MMKwMTUnMDAuMCJF!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" 
-            width="100%" 
-            height="100%" 
-            style="border:0;" 
+            src="https://www.google.com/maps?q=16-2+Kasturi+Estate+1st+St,+Teynampet,+Chennai+600018&output=embed" 
             allowfullscreen="" 
-            loading="lazy">
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
       </div>
